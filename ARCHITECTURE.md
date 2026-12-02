@@ -1,4 +1,4 @@
-# Nexora modular Unity toolkit architecture
+# Carpevion modular Unity toolkit architecture
 
 ## Supported editor versions
 Unity 2022.3 LTS and Unity 6 LTS; validate both in CI before release. Keep runtime assemblies platform-agnostic, and isolate UnityEditor dependencies in Editor assemblies.
@@ -6,11 +6,11 @@ Unity 2022.3 LTS and Unity 6 LTS; validate both in CI before release. Keep runti
 ## Repository layout
 ```
 Packages/
-  com.nexora.xrcore/
-  com.nexora.project-doctor/
-  com.nexora.asset-auditor/
-  com.nexora.build-optimizer/
-  com.nexora.editor-tools/
+  com.carpevion.xrcore/
+  com.carpevion.project-doctor/
+  com.carpevion.asset-auditor/
+  com.carpevion.build-optimizer/
+  com.carpevion.editor-tools/
 .github/workflows/
 docs/
 ```
@@ -23,4 +23,4 @@ XR Core contains only XR abstractions and optional OpenXR integration. Project D
 For every package: validate package.json metadata and semver; compile Editor and runtime asmdefs; execute EditMode tests; import Samples~ into a clean project; run Unity 2022.3 and Unity 6 matrix; verify UPM Git URL installation; attach changelog and release notes. Never mark a package released without these checks.
 
 ## Versioning
-Use independent SemVer tags per package, e.g. com.nexora.xrcore/v0.1.0. Keep breaking changes in major versions. Publish releases only after tests pass.
+Use independent SemVer tags per package, e.g. com.carpevion.xrcore/v0.1.0. Keep breaking changes in major versions. Publish releases only after tests pass.

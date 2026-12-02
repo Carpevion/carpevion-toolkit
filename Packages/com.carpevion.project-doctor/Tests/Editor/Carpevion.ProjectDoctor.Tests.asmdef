@@ -1,0 +1,12 @@
+{
+  "name": "Carpevion.ProjectDoctor.Tests",
+  "references": [
+    "Carpevion.ProjectDoctor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

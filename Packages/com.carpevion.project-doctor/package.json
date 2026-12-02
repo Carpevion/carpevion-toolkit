@@ -1,0 +1,10 @@
+{
+  "name": "com.carpevion.project-doctor",
+  "version": "0.1.0-preview.1",
+  "displayName": "Carpevion Project Doctor",
+  "description": "Read-only project settings and build scene diagnostics; export text.",
+  "unity": "2022.3",
+  "author": {
+    "name": "Carpevion"
+  }
+}

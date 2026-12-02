@@ -1,0 +1,1 @@
+using NUnit.Framework; using Carpevion.EditorTools; public class EditorToolsTests { [Test] public void CountNonNegative(){Assert.GreaterOrEqual(SelectionInfo.Count,0);} }
