@@ -1,0 +1,12 @@
+{
+  "name": "Carpevion.AssetAuditor.Tests",
+  "references": [
+    "Carpevion.AssetAuditor"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

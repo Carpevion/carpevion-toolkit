@@ -1,0 +1,6 @@
+{
+  "name": "Carpevion.EditorTools",
+  "includePlatforms": [
+    "Editor"
+  ]
+}

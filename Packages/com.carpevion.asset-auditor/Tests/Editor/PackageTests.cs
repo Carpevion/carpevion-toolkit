@@ -1,0 +1,1 @@
+using NUnit.Framework; using Carpevion.AssetAuditor; public class AuditorTests { [Test] public void ExclusionRespectsBoundary(){Assert.IsTrue(Auditor.IsExcluded("Assets/Foo/a",new[]{"Assets/Foo"}));Assert.IsFalse(Auditor.IsExcluded("Assets/Food/a",new[]{"Assets/Foo"}));} }

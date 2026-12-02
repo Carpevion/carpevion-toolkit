@@ -1,0 +1,12 @@
+{
+  "name": "Carpevion.XRCore.Tests",
+  "references": [
+    "Carpevion.XRCore"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "com.carpevion.asset-auditor",
+  "version": "0.1.0-preview.1",
+  "displayName": "Carpevion Asset Auditor",
+  "description": "Report source files >=10 MiB and texture import limits above 2048; optional API exclusions.",
+  "unity": "2022.3",
+  "author": {
+    "name": "Carpevion"
+  }
+}

@@ -1,0 +1,2 @@
+using NUnit.Framework; using UnityEngine; using Carpevion.XRCore;
+public class XRCoreTests { [Test] public void OffsetUsesRotation(){ var p=PoseMath.Offset(new Pose(Vector3.zero,Quaternion.Euler(0,90,0)),Vector3.forward); Assert.That(p.position.x,Is.EqualTo(1).Within(.001)); } }

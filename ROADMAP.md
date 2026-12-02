@@ -1,4 +1,4 @@
-# Nexora delivery roadmap
+# Carpevion delivery roadmap
 
 - [ ] M0 Establish Packages/ monorepo, package naming, licenses, asmdefs and versioning
 - [ ] M1 XR Core runtime interfaces, adapters and EditMode tests

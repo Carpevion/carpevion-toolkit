@@ -1,0 +1,1 @@
+using NUnit.Framework; using Carpevion.ProjectDoctor; public class DoctorTests { [Test] public void IncludesUnityVersion(){ Assert.That(Doctor.Diagnose()[0],Does.StartWith("Unity:")); } }

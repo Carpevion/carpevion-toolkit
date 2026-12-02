@@ -1,0 +1,12 @@
+{
+  "name": "Carpevion.BuildOptimizer.Tests",
+  "references": [
+    "Carpevion.BuildOptimizer"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}
