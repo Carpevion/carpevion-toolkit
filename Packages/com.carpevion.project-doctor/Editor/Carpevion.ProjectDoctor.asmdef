@@ -1,0 +1,6 @@
+{
+  "name": "Carpevion.ProjectDoctor",
+  "includePlatforms": [
+    "Editor"
+  ]
+}

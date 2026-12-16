@@ -1,0 +1,12 @@
+{
+  "name": "Carpevion.EditorTools.Tests",
+  "references": [
+    "Carpevion.EditorTools"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}
