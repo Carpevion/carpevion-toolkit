@@ -1,0 +1,10 @@
+{
+  "name": "com.carpevion.editor-tools",
+  "version": "0.1.0-preview.1",
+  "displayName": "Carpevion Editor Tools",
+  "description": "Selection inspector and object ping utility.",
+  "unity": "2022.3",
+  "author": {
+    "name": "Carpevion"
+  }
+}

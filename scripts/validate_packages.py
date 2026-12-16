@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 root = Path("Packages")
 expected = {"xrcore", "project-doctor", "asset-auditor", "build-optimizer", "editor-tools"}
-assert {p.name.removeprefix("com.nexora.") for p in root.iterdir() if p.is_dir()} == expected
+assert {p.name.removeprefix("com.carpevion.") for p in root.iterdir() if p.is_dir()} == expected
 for p in root.iterdir():
     if not p.is_dir():
         continue

@@ -8,4 +8,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Validate package files
-        run: python3 scripts/validate_packages.py
+        run: |
+          python3 scripts/validate.py
+          python3 scripts/validate_packages.py

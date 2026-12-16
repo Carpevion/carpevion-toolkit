@@ -1,0 +1,1 @@
+using NUnit.Framework; using Carpevion.BuildOptimizer; public class OptimizerTests { [Test] public void AlwaysIncludesProfiling(){Assert.That(Optimizer.Recommend(),Has.Some.Contains("Profile"));} }

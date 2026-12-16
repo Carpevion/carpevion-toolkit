@@ -1,0 +1,6 @@
+{
+  "name": "Carpevion.BuildOptimizer",
+  "includePlatforms": [
+    "Editor"
+  ]
+}

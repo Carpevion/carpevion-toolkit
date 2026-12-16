@@ -1,0 +1,6 @@
+{
+  "name": "Carpevion.AssetAuditor",
+  "includePlatforms": [
+    "Editor"
+  ]
+}
