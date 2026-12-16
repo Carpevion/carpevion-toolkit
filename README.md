@@ -15,3 +15,8 @@ Modular Unity development utilities for XR and editor productivity. Initial sour
   `https://github.com/Carpevion/carpevion-toolkit.git?path=/Packages/com.carpevion.editor-tools`
 
 Install from Unity Package Manager > Add package from git URL, after merging the implementation. Unity 2022.3 LTS and Unity 6 LTS are targets, not verified compatibility claims. EditMode tests require Unity Test Framework and testables entries in the consuming project manifest. No destructive asset operations or external telemetry. License selection pending maintainer approval.
+
+
+## Integrated preview capabilities
+
+Includes XR trigger and device enumeration, largest-asset reports, missing enabled scene diagnostics, build duration/size logging and selection inspection. See [release checklist](docs/RELEASE_CHECKLIST.md) and [validation](docs/VALIDATION.md). Both metadata scripts must pass; Unity runtime validation and licensing remain required before distribution.
